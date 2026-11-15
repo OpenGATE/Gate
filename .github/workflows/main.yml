@@ -24,7 +24,7 @@ jobs:
 
     env:
       ROOT_VERSION: 'v6-38-00'
-      ITK_VERSION: 'v5.4.2'
+      ITK_VERSION: 'v5.4.7'
       GEANT4_VERSION: 'v11.4.0'
       ROOT_DIR: $(HOME)/software/root
       GEANT4_DIR: $(HOME)/software/geant4
@@ -138,8 +138,8 @@ jobs:
           cd $HOME/option_dependencies
           if [ "${{ matrix.options }}" == 'torch' ]; then
             if [ "${{ matrix.os }}" == 'ubuntu-latest' ]; then
-              wget https://download.pytorch.org/libtorch/cpu/libtorch-cxx11-abi-shared-with-deps-1.10.1%2Bcpu.zip
-              unzip libtorch-cxx11-abi-shared-with-deps-1.10.1+cpu.zip
+              wget https://download.pytorch.org/libtorch/cpu/libtorch-cxx11-abi-shared-with-deps-2.2.0%2Bcpu.zip
+              unzip libtorch-cxx11-abi-shared-with-deps-2.2.0+cpu.zip
             elif [ "${{ matrix.os }}" == 'macos-latest' ]; then
               wget https://download.pytorch.org/libtorch/cpu/libtorch-macos-arm64-2.2.0.zip
               unzip libtorch-macos-arm64-2.2.0.zip
