@@ -194,7 +194,7 @@ void GateFixedForcedDetectionActor::GetEnergyList(std::vector<double> & energyLi
       mMaxPrimaryEnergy = std::max(mMaxPrimaryEnergy, energyList.back());
       mMinPrimaryEnergy = std::min(mMinPrimaryEnergy, energyList.back());
       }
-    for (unsigned int i = 0; i < energyHistogram.GetVectorLength(); i++)
+    for (unsigned int i = 0; i < energyWeightList.size(); i++)
       {
       energyWeightList[i] /= weightSum;
       }
