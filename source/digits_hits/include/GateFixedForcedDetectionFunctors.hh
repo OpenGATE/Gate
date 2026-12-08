@@ -79,7 +79,7 @@ namespace GateFixedForcedDetectionFunctor
                                const double stepLengthInVoxel,
                                const double weight,
                                const float *p,
-                               const int i)
+                               const ptrdiff_t i)
         {
         m_InterpolationWeights[threadId][(int) (p[i])] += stepLengthInVoxel * weight;
         return 0.;
